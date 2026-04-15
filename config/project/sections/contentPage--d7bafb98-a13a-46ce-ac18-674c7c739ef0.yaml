@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 0c0233e7-0c29-42e5-b373-688e90b18535 # entryType.contentPage
+handle: contentPage
+maxAuthors: 1
+name: section.contentPage
+previewTargets:
+  -
+    label: 'Strona podstawowa pozycja'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  cf71bf77-a719-49b4-b683-65b57024486c: # Wersja pl
+    enabledByDefault: true
+    hasUrls: true
+    template: theme/_pages/content-page
+    uriFormat: '{slug}'
+type: channel

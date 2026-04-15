@@ -1,0 +1,147 @@
+color: null
+description: null
+fieldLayouts:
+  1401ec1d-ddff-45c0-a210-b5c3a067b51f:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-08-24T14:14:53+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: a506ef3a-06a2-46de-a6c2-dd3c1d42bde6
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T14:17:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: coverAsset
+            instructions: null
+            label: Okładka
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 96014689-cada-417b-8692-e4f5ab380353
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T14:17:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: eded6fc3-e4c3-43f6-b8c4-98c26237394b # field.richText
+            handle: text
+            instructions: null
+            label: Tekst
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 179ef670-2e8b-44ec-a47f-4b17f92d5904
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 7c8c38b2-bb98-4e93-8a61-6fd2968b37d6
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T14:17:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 53a6eb74-54b4-429b-972e-363d6fffb7aa # field.seoAltTitle
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6cf48d3f-724f-4185-a562-844999f00c8b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T14:17:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 677c6894-1999-44f4-9d5c-58351a4ccd13 # field.openGraphImage
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7ed3501c-9d07-4bc5-8d6c-25018aa9006f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T14:17:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: b9ba7b60-3c9d-44f8-a006-5d74a0fc467f # field.seoDescription
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3c9580cf-5113-4543-8b42-aa5e9f3940a7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T14:17:00+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 0b8d3e9d-7490-4ac7-9a45-d66955886e6f # field.seoRobots
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e687e1cb-6c7e-4db4-ac25-a4c9be1fa483
+            userCondition: null
+            warning: null
+            width: 100
+        name: Seo
+        uid: 6805a975-34c7-4349-ae8d-3d7fcda283ec
+        userCondition: null
+handle: newsSingleFields
+hasTitleField: true
+icon: null
+name: 'Aktualności - pola'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

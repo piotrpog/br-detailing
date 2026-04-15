@@ -1,0 +1,29 @@
+columnSuffix: null
+handle: testimonialsItems
+instructions: null
+name: 'Opinie - lista'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 970dffb1-35c2-44d2-9275-038c2c3242c5 # Opinia
+        -
+          - group
+          - Ogólne
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

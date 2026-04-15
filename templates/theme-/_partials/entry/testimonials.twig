@@ -1,0 +1,182 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'testimonials-one testimonials-section',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockContent %}
+
+    <div class="section-header mb-2-9 text-center" data-aos="fade-down">
+        <span class="text-muted text-uppercase small letter-spacing-4 d-block mb-3 font-weight-600">OPINIE KLIENTÓW</span>
+        <h2 class="section-header__main mb-0">Opinie klientów, którzy oczekiwali więcej niż samego wykonania</h2>
+        <p class="testimonials-lead">Doceniają nas za efekt, tempo realizacji, organizację i komunikację.</p>
+    </div>
+
+    <div class="swiper" data-testimonials-slider>
+        <div class="swiper-wrapper">
+            {% for item in entry.testimonialsItems.all() %}
+                <div class="swiper-slide">
+                    <div class="testimonials-card wow fadeInUp" data-wow-duration='1500ms' data-wow-delay='00ms'>
+                        <h3 class="testimonials-card__name">
+                            {{ item.personName|nl2br }}
+                        </h3>
+                        <div class="testimonials-card__content">
+                            {{ item.text|nl2br }}
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+        <div class="swiper-pagination testimonials-section__pagination"></div>
+    </div>
+
+    <div class="trustindex-container mt-4">
+        <script defer async src="https://cdn.trustindex.io/loader.js?f958a086665d827982565a47595"></script>
+    </div>
+
+{% endblock %}
+
+{% css %}
+--rofiex-base: #ffa101;
+--rofiex-text: #636363;
+--rofiex-base: #FE574F;
+--rofiex-base-rgb: 254, 87, 79;
+--rofiex-white: #fff;
+--rofiex-black: #000000;
+--rofiex-black3: #333333;
+{% endcss %}
+
+{% css %}
+.testimonials-one {
+    position: relative;
+    z-index: 1;
+    padding: 120px 0;
+}
+@media (max-width: 767px) {
+    .testimonials-one {
+        padding: 80px 0;
+    }
+}
+.testimonials-one .container {
+    max-width: 1730px;
+}
+.testimonials-one .col-xl-3 {
+    width: 25%;
+}
+@media (max-width: 1499px) {
+    .testimonials-one .col-xl-3 {
+        width: 33.33333333%;
+    }
+}
+@media (max-width: 1199px) {
+    .testimonials-one .col-xl-3 {
+        width: 50%;
+    }
+}
+@media (max-width: 767px) {
+    .testimonials-one .col-xl-3 {
+        width: 100%;
+    }
+}
+
+.testimonials-card {
+    transition: all 500ms ease;
+    background-color: var(--rofiex-gray, #F5F1EF);
+    border-radius: 50px;
+    padding: 55px 30px 46px;
+    overflow: hidden;
+}
+@media (max-width: 767px) {
+    .testimonials-card {
+        padding: 39px 25px 50px;
+    }
+}
+.testimonials-card:hover {
+    background-color: var(--rofiex-black, #000000);
+}
+.testimonials-card:hover .testimonials-card__name,
+.testimonials-card:hover .testimonials-card__designation,
+.testimonials-card:hover .testimonials-card__content {
+    color: var(--rofiex-white, #fff);
+}
+.testimonials-card:hover .testimonials-card__image {
+    border-color: var(--rofiex-white, #fff);
+}
+.testimonials-card:hover .testimonials-card__shape {
+    visibility: hidden;
+    opacity: 0;
+}
+.testimonials-card:hover .testimonials-card__shape-hover {
+    visibility: visible;
+    opacity: 1;
+}
+.testimonials-card__name {
+    margin: 0;
+    text-transform: capitalize;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 11px;
+    transition: all 300ms ease;
+}
+.testimonials-card__content {
+    margin: 0 0 26px;
+    font-style: italic;
+    transition: all 300ms ease;
+}
+{% endcss %}
+
+{% css %}
+.testimonials-section__pagination{
+    position: static;
+    margin-top: 3rem;
+    .swiper-pagination-bullet{
+        width: 1rem;
+        height: 1rem;
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+    .swiper-pagination-bullet-active{
+        background-color: var(--rofiex-base);
+    }
+}
+{% endcss %}
+
+{% css 'https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.css' %}
+{% js 'https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.js' %}
+
+{% js %}
+// Initialize Swiper
+const swiper = new Swiper('[data-testimonials-slider]', {
+    slidesPerView: 1,
+    spaceBetween: 16,
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    },
+    breakpoints: {
+        1023: {
+            slidesPerView: 3,
+            spaceBetween: 20,
+        }
+    }
+});
+{% endjs %}
+
+{% css %}
+.testimonials-card__content{
+    margin-bottom: 0px;
+}
+.trustindex-container {
+    padding-top: 2rem;
+}
+.testimonials-lead {
+    color: #555;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+    line-height: 1.6;
+}
+{% endcss %}

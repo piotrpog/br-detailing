@@ -1,0 +1,181 @@
+columnSuffix: null
+handle: pageBuilder
+instructions: null
+name: field.pageBuilder
+searchable: false
+settings:
+  createButtonLabel: field.pageBuilder.add
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 1806f3ce-8ef8-44c7-b3d1-625b62307100 # block.header
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 9f138cfe-9e3e-4c38-9bd9-87633b112c11 # block.richText
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 8e0bf467-4db0-4657-b48e-98bd26cf4d23 # Blog wstęp
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - a85dfae3-6527-43eb-b065-93c179acac8c # Kafelki z ikonami 1
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 6d4996d1-b5df-4467-a2d1-df6ae902f77c # Kolumny obraz i tekst
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 1646729e-d105-4b2f-aeaf-95142601a211 # Kontakt
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 29aa9c6e-99e1-49cb-9150-547b206d69d3 # Sekcja tytułowa
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - ca496a48-e608-408c-91cd-c71a690d3d9d # Kafelki z ikonami 2
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 7cb185ec-eeec-4cac-82f8-5ac58d88d65c # Lokalizacja
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 6bfe83c2-e03d-420f-8178-3ee2a4f885ea # Kafelki z tekstem
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 9c1cfcf5-e67f-4597-bd71-ef21dfcdff7f # Video
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - cea5cdc2-3e56-4d96-9748-f3cc895990e7 # Galeria
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 33073512-6dca-42fc-a8da-0c4ae4caf103 # Akordeon
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 82c8d58b-8ab1-4652-9518-c108b6acc38e # Kafelki ikona, tekst i tło
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 4f866230-c459-4399-965b-a7447127df53 # Lista logo
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 637bd44a-8369-4ee0-a359-0443fc6d60c8 # Blog lista
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 7f8f87fb-03c6-4049-8ebf-c5e68847696b # Tabela cennik
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - fada7eb9-36ce-454f-8ae8-db626c73f68f # Przyciski z linkami
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - f1d0b21c-0fc0-46ee-b20d-1ac3279b3943 # Opinie
+        -
+          - group
+          - Ogólne
+    -
+      __assoc__:
+        -
+          - uid
+          - 30a44582-37d6-4702-9535-3397861bec07 # block.blockSharedContent
+        -
+          - group
+          - Ogólne
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

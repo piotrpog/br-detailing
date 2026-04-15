@@ -1,0 +1,43 @@
+<!DOCTYPE HTML>
+
+{% set htmlAttr = {
+	lang: currentSite.language,
+	dir: craft.app.i18n.getLocaleById(currentSite.id).getOrientation(),
+} %}
+
+<html {{attr(htmlAttr)}}>
+<head>
+
+<!-- Strona stworzona przez: Piotr Pogorzelski - pogorzelskiweb.pl -->
+{% hook 'seomateMeta' %}
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+{% include themePath('_system/meta') %}
+{% do craft.theme.registerAssetBundles() %}
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/br-favicon-512.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="stylesheet" href="/static/custom.css?v={{ now|date('YmdHi') }}">
+
+</head>
+
+{% set bodyAttr = {
+	class: [
+		bodyClass ?? null,
+		craft.app.request.isMobileBrowser() ? 'is-mobile' : 'is-desktop',
+		'br-detailing',
+	]
+} %}
+
+<body {{attr(bodyAttr)}}>
+
+{% include themePath('_components/quick-edit') %}
+{{ craft.theme.getEditLinkHtml() }}
+{% block layout %}{% endblock %}
+</body>
+</html>

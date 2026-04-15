@@ -1,0 +1,52 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'images-with-captions',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockContent %}
+
+    <div class="row">
+        {% for item in entry.imagesWithCaptionsItems.all() %}
+        <div class="col-12 col-md-4">
+            <div class="images-with-captions__item">
+
+                <a href="{{ item.image1.one().getUrl({width: 2100}) ?? null }}">
+                {% set settings =
+                    [
+                        {
+                            asset: item.imageAsset.one(),
+                            transform: {
+                                width: 500,
+                                mode: 'crop',
+                            },
+                        }
+                    ]
+                %}
+                {% set htmlAttributes = {
+                    class: 'images-with-captions__image',
+                } %}
+                {{ craft.images.pictureMultiple(settings, htmlAttributes) }}
+                </a>
+
+                <div class="images-with-captions__header">
+                    {{ item.header|nl2br }}
+                </div>
+
+                <div class="images-with-captions__header">
+                    {{ item.text }}
+                </div>
+
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+{% endblock %}
+
+{% css %}
+
+{% endcss %}

@@ -1,0 +1,53 @@
+color: null
+description: null
+fieldLayouts:
+  7c586279-e48c-4e6e-8593-e630ef35b3a3:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-08T05:58:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: header
+            instructions: null
+            label: Nagłówek
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a4e7d053-d995-48b3-9468-c861fb8a5d67
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-09-08T06:04:45+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: eded6fc3-e4c3-43f6-b8c4-98c26237394b # field.richText
+            handle: text
+            instructions: null
+            label: Tekst
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ecb87f35-29fb-4457-b4aa-e8e26cdfc313
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 63d97dd8-a727-4d9f-bbf1-dc698ddf9541
+        userCondition: null
+handle: accordionListFields
+hasTitleField: false
+icon: null
+name: 'Akordeon - lista - pola'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

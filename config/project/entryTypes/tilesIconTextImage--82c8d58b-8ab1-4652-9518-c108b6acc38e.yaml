@@ -1,0 +1,74 @@
+color: rose
+description: null
+fieldLayouts:
+  41ddff64-7c5f-46a6-941d-2acd07d064a5:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-10T12:08:45+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2dc785a5-8f36-4239-a57b-133e969ceb48
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-09-10T12:08:45+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: e30ebf54-746f-4029-b139-3cf04594c785 # Kafelki ikona, tekst i tło - pozycje
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3590d3fc-f796-4c48-8f39-891efb183fff
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: afc01016-0be3-4464-9d24-5d0090363333
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-10T12:08:45+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 62023ac7-c9d4-449f-b919-20dd5eb2f3ac
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: 6018d6ac-30ff-4bcc-a5d9-f623f3fbd81c
+        userCondition: null
+handle: tilesIconTextImage
+hasTitleField: false
+icon: table-cells
+name: 'Kafelki ikona, tekst i tło'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

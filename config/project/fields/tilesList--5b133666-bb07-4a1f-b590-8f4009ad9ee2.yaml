@@ -1,0 +1,29 @@
+columnSuffix: null
+handle: tilesList
+instructions: null
+name: 'Lista kafelków'
+searchable: false
+settings:
+  createButtonLabel: Dodaj
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 377c63d7-283f-4950-8fec-6e7d58f9f8d8 # kafelków - pola
+        -
+          - group
+          - Ogólne
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

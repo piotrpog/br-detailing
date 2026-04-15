@@ -1,0 +1,74 @@
+color: cyan
+description: null
+fieldLayouts:
+  5269c309-07e0-4b10-8493-3ec636d0b24d:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T12:48:33+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 718193ae-5f37-427d-b60c-50e9ec98ab54
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T12:48:33+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5b133666-bb07-4a1f-b590-8f4009ad9ee2 # Lista kafelków
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a5596037-c2cb-408f-89d5-e6960df39a8d
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: fa73800b-62ef-4082-9394-9fcd5073dc5a
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T12:48:33+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b1eb7205-8dfe-45ab-9808-32d26a1e3038
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: 27a0ec72-d206-4780-b3d5-9cc5f2a6558e
+        userCondition: null
+handle: tilesWithIcons1
+hasTitleField: false
+icon: grid
+name: 'Kafelki z ikonami 1'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

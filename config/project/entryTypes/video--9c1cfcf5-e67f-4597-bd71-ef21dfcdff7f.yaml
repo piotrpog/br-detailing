@@ -1,0 +1,59 @@
+color: violet
+description: null
+fieldLayouts:
+  705cf36d-3496-4b05-92ed-0427ae20da78:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-10-06T18:32:02+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: a8ea1140-b940-472a-9c2b-c050a1e68dc5 # Plik video
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1038e610-85e0-4dc5-b26c-275e766a869e
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: bf9bc9a5-b636-4a44-824b-fa767137f186
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-28T19:27:44+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bd88b0e3-7797-4313-a310-cfa64e44207a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: 0c6c7067-0870-4b1b-b5de-4b877afdfc2b
+        userCondition: null
+handle: video
+hasTitleField: false
+icon: video
+name: Video
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

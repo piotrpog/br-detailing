@@ -1,0 +1,59 @@
+color: rose
+description: null
+fieldLayouts:
+  28db4968-88ba-4419-87aa-decd5b9bfa62:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-01-22T14:15:24+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: mapAddress
+            instructions: null
+            label: 'Adres mapy do osadzenia'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6dc3bcf8-b6e8-44ba-85a0-1d28c56eeb47
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: d8920de7-afd1-498f-b26c-19a0fd76a7fc
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T16:28:33+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9ce5731a-244e-4b40-952e-7342a376d4cb
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: f3854422-a0b6-4413-a2f9-506963931e3f
+        userCondition: null
+handle: location
+hasTitleField: false
+icon: map-location
+name: Lokalizacja
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

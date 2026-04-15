@@ -1,0 +1,28 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'pricing-table',
+] %}
+
+{% block blockContent %}
+
+    {{ entry.sectionHeader.render() }}
+
+    {% set rows = entry.threeColumnsTable %}
+    {% if rows|length %}
+    <div class="pricing-table__wrapper">
+        <table class="pricing-table__table">
+            <tbody>
+                {% for row in rows %}
+                <tr{% if loop.first %} class="pricing-table__header-row"{% endif %}>
+                    <td class="pricing-table__col1">{{ row.column1|nl2br }}</td>
+                    <td class="pricing-table__col2">{{ row.column2|nl2br }}</td>
+                    <td class="pricing-table__col3">{{ row.column3|nl2br }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% endif %}
+
+{% endblock %}

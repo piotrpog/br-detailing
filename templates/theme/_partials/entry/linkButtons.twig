@@ -1,0 +1,26 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'link-buttons',
+] %}
+
+{% block blockContent %}
+
+    {% set links = entry.linksList.all() %}
+    {% if links|length %}
+    <div class="link-buttons__wrapper">
+        {% for item in links %}
+            {% set link = item.singleLinkItem %}
+            {% if link %}
+                {{ tag('a', {
+                    href: link.url,
+                    target: link.target ? '_blank' : null,
+                    class: 'link-buttons__btn',
+                    text: link.label,
+                }) }}
+            {% endif %}
+        {% endfor %}
+    </div>
+    {% endif %}
+
+{% endblock %}

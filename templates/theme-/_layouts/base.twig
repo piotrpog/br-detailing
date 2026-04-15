@@ -1,0 +1,49 @@
+<!DOCTYPE HTML>
+
+{% set htmlAttr = {
+	lang: currentSite.language,
+	dir: craft.app.i18n.getLocaleById(currentSite.id).getOrientation(),
+} %}
+
+<html {{attr(htmlAttr)}}>
+<head>
+
+<!-- Strona stworzona przez: Piotr Pogorzelski - pogorzelskiweb.pl -->
+{% hook 'seomateMeta' %}
+
+{% include themePath('_system/meta') %}
+{% do craft.theme.registerAssetBundles() %}
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="icon" type="image/png" sizes="180x180" href="/static/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/favicon.png">
+<meta property="og:image" content="https://test.gns.cfolks.pl/static/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+</head>
+
+{% set bodyAttr = {
+	class: [
+		bodyClass ?? null,
+		craft.app.request.isMobileBrowser() ? 'is-mobile' : 'is-desktop',
+	]
+} %}
+
+<body {{attr(bodyAttr)}}>
+
+{% include themePath('_components/quick-edit') %}
+{{ craft.theme.getEditLinkHtml() }}
+{% block layout %}{% endblock %}
+
+<link rel="stylesheet" href="/static/custom.css?v=8">
+
+<!-- Sticky CTA mobile -->
+<a href="tel:+48697148500" class="mobile-sticky-cta">
+    <i class="ti-mobile"></i> Porozmawiaj o inwestycji
+</a>
+</body>
+</html>

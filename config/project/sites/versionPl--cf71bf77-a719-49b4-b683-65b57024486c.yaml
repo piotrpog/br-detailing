@@ -1,0 +1,9 @@
+baseUrl: '@web'
+enabled: true
+handle: versionPl
+hasUrls: true
+language: pl
+name: 'Wersja pl'
+primary: true
+siteGroup: 3daa580c-b96b-48de-a5a6-f3e0a4f4a8e8 # Acowork 1.1
+sortOrder: 1

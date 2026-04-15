@@ -1,0 +1,74 @@
+color: orange
+description: null
+fieldLayouts:
+  75a1c003-bf94-4010-bd2b-76e4f2fe16d4:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-10T15:29:42+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7510cb11-4b6d-45d5-89e0-03bf44021776
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-10-14T21:00:29+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: e2bbdc32-5bb1-4589-b34e-a0277ec0e7c1 # Lista logo
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b6967c8a-bbca-4695-90d5-8a443ac51ca0
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 971c2683-3599-42f0-ae6d-d9c26a892bca
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-10T15:29:42+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 30c58fe6-f6fe-4301-bc13-2e9bb1ac3feb
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: 77911f4b-cfa2-42de-bd30-4ae321d6c8b0
+        userCondition: null
+handle: logoList
+hasTitleField: false
+icon: star
+name: 'Lista logo'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

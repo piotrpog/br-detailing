@@ -1,0 +1,169 @@
+<footer class="position-relative pt-6 pt-md-8 pt-lg-10 pt-xl-12 bg-secondary">
+    <div class="container z-index-9 position-relative">
+        <div class="row mt-n5 pb-6 pb-md-8 pb-lg-10 pb-xl-12">
+            <div class="col-lg-6 mt-5">
+                <div>
+                    <a href="{{ currentSite.baseUrl }}" class="d-inline-block mb-4">
+                        <img src="/static/br-logo.png" alt="B.R Detailing Garage" class="br-footer-logo">
+                    </a>
+                    <h2 class="text-white w-90 display-4 font-weight-800 mb-0 lh-3 page-footer__slogan">
+                        {{ settings.footerSlogan }}
+                    </h2>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="row">
+                    <div class="col-sm-7 mt-5">
+                        <div>
+                            {% if settings.address %}
+                            <div class="textwidget">
+                                {% if settings.addressHeader %}
+                                    <div class="sec-title pb-2">
+                                        <h3 class="text-white">{{ settings.addressHeader|nl2br }}</h3>
+                                    </div>
+                                {% endif %}
+                                <a class="mb-0 display-29 display-md-28 display-xl-27 text-white" href="{{ settings.addressLink }}" target="_blank">
+                                    <i class="fas fa-map-marker-alt"></i> {{ settings.address|nl2br }}
+                                </a>
+                            </div>
+                            {% endif %}
+
+
+                            {% if settings.facebookLink %}
+                            <div class="textwidget mt-4">
+                                {% if settings.socialMediaHeader %}
+                                <div class="sec-title pb-2">
+                                    <h3 class="text-white">{{ settings.socialMediaHeader|nl2br }}</h3>
+                                </div>
+                                {% endif %}
+                                <a class="mb-0 display-29 display-md-28 display-xl-27 text-white" href="{{ settings.facebookLink }}" target="_blank">
+                                    <i class="fab fa-facebook"></i> {{ settings.facebookFooterText ? settings.facebookFooterText|nl2br : settings.facebookLink }}
+                                </a>
+                                <br>
+                                <a class="mb-0 display-29 display-md-28 display-xl-27 text-white" href="https://www.tiktok.com/@b.r.detailing.gar" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-tiktok"></i> TikTok
+                                </a>
+                                <br>
+                                <a class="mb-0 display-29 display-md-28 display-xl-27 text-white" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-instagram"></i> Instagram
+                                </a>
+                            </div>
+                            {% endif %}
+
+                            {% if settings.companyInfo %}
+                            <div class="pt-4">
+                                <div class="textwidget">
+                                    {% if settings.companyInfoHeader %}
+                                    <div class="sec-title pb-2">
+                                        <h3 class="text-white">{{ settings.companyInfoHeader|nl2br }}</h3>
+                                    </div>
+                                    {% endif %}
+                                    <div class="display-29 display-md-28 display-xl-27 text-white">
+                                        {{ settings.companyInfo|nl2br }}
+                                    </div>
+                                </div>
+                            </div>
+                            {% endif %}
+
+                        </div>
+                    </div>
+
+                    {% if settings.phone or settings.emailAddress %}
+                    <div class="col-sm-5 mt-5 text-sm-end">
+                        <div>
+                            <div class="textwidget">
+                                {% if settings.contactHeader %}
+                                <div class="sec-title pb-4">
+                                    <h3 class="text-white">{{ settings.contactHeader|nl2br }}</h3>
+                                </div>
+                                {% endif %}
+
+                                {% if settings.emailAddress %}
+                                <p class="email">
+                                    <a href="mailto:{{ settings.emailAddress }}" class="br-footer-contact-link">
+                                        <i class="fas fa-envelope"></i> {{ settings.emailAddress }}
+                                    </a>
+                                </p>
+                                {% endif %}
+
+                                {% if settings.phone %}
+                                <p class="phone">
+                                    <a href="tel:{{ settings.phone }}" class="br-footer-contact-link br-footer-contact-link--phone">
+                                        <i class="fas fa-phone"></i> {{ settings.phone }}
+                                    </a>
+                                </p>
+                                {% endif %}
+
+                            </div>
+                        </div>
+                    </div>
+                    {% endif %}
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="border-top border-color-light-white z-index-9 position-relative">
+        <div class="container">
+            <div class="row align-items-center py-4">
+                <div class="col-md-7 col-lg-6 text-center text-md-start order-2 order-md-1">
+                    <p class="d-inline-block text-white mb-0">
+                        &copy; {{ 'now'|date('yy') }} {{ settings.copyrightText|nl2br }}</p>
+                        <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                        {% set links = footerLinks.linksList.all() %}
+                        {% for item in links %}
+                        {% set link = item.singleLinkItem %}
+                        {% if link %}
+                            {{ tag('a', {
+                                href: link.url,
+                                target: link.target ? '_blank' : null,
+                                class: [
+                                    'text-white text-decoration-underline',
+                                ],
+                                text: link.label,
+                            }) }}
+                        {% endif %}
+                        {% endfor %}
+                        </div>
+                </div>
+                <div class="col-md-5 col-lg-6 text-center text-md-end mb-3 mb-md-0 order-1 order-md-2 page-footer__made-by">
+                    <span>Realizacja:</span>
+                    <a href="https://pogorzelskiweb.pl/" target="_blank">Piotr Pogorzelski Web Development</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+{% css %}
+.page-footer__made-by{
+    color: white;
+    a{
+        font-weight: bold;
+        color: var(--br-gold, #C9A84C);
+    }
+}
+.page-footer__phone-desc{
+    color: white;
+}
+.page-footer__slogan{
+    strong{
+        color: var(--br-gold, #C9A84C) !important;
+    }
+}
+.br-footer-contact-link {
+    color: var(--br-gold, #C9A84C) !important;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+    text-decoration: none;
+}
+.br-footer-contact-link:hover {
+    color: #fff !important;
+}
+.br-footer-contact-link--phone {
+    font-size: 1.15rem;
+}
+{% endcss %}

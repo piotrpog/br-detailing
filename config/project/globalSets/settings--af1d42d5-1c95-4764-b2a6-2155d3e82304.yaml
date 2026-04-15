@@ -1,0 +1,270 @@
+fieldLayouts:
+  954107fc-ecfd-41ae-a33c-b307dafb2e63:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-01-22T11:47:02+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: a19b6737-a7d5-4b16-9fdd-3abe3c24489f # field.singleLink
+            handle: linkButtonTop
+            instructions: null
+            label: 'Link przycisk górna belka'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ee66e6fe-82b8-4ff5-abac-8fef7e39d992
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T13:52:02+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: socialMediaHeader
+            instructions: null
+            label: 'Social media nagłówek'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cc57ee2c-f045-4ba3-bfe0-1b8527ebbc8e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T13:52:02+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: facebookFooterText
+            instructions: null
+            label: 'Facebook stopka tekst'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ccbe496a-6514-4473-a338-a58a01ef87ab
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T11:47:02+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: facebookLink
+            instructions: null
+            label: 'Link facebook'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f4be4614-b21b-45e1-9014-208c730bd989
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T13:48:24+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: companyInfoHeader
+            instructions: null
+            label: 'Dane firmy nagłówek'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fef1bec2-dcf6-4cde-bd9d-95e13e128096
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T11:59:23+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: companyInfo
+            instructions: null
+            label: 'Dane firmy'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9d92cf89-e1a5-4ffe-b130-6f7f3f6dca32
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T13:48:24+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: addressHeader
+            instructions: null
+            label: 'Adres nagłówek'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fbc31fb1-e199-42d7-926c-50f8a835b02f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T11:59:23+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: address
+            instructions: null
+            label: Adres
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b0a733e8-56ee-4d85-97d5-e4a4c2203ca8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T14:06:26+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: addressLink
+            instructions: null
+            label: 'Adres link'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e210e1ac-b95d-4692-b7a6-3b2d84d7f5d8
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T13:48:24+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: contactHeader
+            instructions: null
+            label: 'Kontakt nagłówek'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e82cee85-cc5f-4484-87ae-edc1cfaf50ee
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T11:59:23+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: phone
+            instructions: null
+            label: 'Numer telefonu'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 799bae82-c265-466e-8764-c0a1cb8704ad
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T11:59:23+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: emailAddress
+            instructions: null
+            label: Email
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e67a04e2-5b2f-4a40-a353-1d936bea0697
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T13:44:07+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: copyrightText
+            instructions: null
+            label: 'Tekst copyright'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 663bf978-947a-4b83-8d1c-6a0872a3b0f0
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T13:44:07+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e53bf52b-8e8a-430f-8e63-f5da95364eb9 # field.textEmphasized
+            handle: footerSlogan
+            instructions: null
+            label: 'Slogan stopka'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c66adc38-f790-4a22-a052-76311e165e32
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-03-20T21:40:33+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: favicon
+            instructions: null
+            label: Favicona
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f563a3fa-1d86-49a6-aa15-f5e4e931bca2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-03-20T21:40:33+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: logoTop
+            instructions: null
+            label: 'Logo góra'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 15ee5065-d314-431c-a36c-b73997cd8c04
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: d95061b7-7c73-4733-a8cd-38f3306ef76b
+        userCondition: null
+    thumbFieldKey: null
+handle: settings
+name: Ustawienia
+sortOrder: 4

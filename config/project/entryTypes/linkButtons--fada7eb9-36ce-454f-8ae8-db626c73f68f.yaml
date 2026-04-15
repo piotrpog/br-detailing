@@ -1,0 +1,42 @@
+allowLineBreaksInTitles: false
+color: lime
+description: null
+fieldLayouts:
+  d599eeb9-a695-4cd5-8930-6b4b92247c42:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-04-09T21:57:56+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2d61270d-ecda-45a6-ac7b-91b0295b4041 # field.linksList
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f4f3fb45-c886-48bb-a886-c8c476d20f05
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: a71bd8d6-d8de-45ab-bd6a-9a644c040cf7
+        userCondition: null
+    thumbFieldKey: null
+handle: linkButtons
+hasTitleField: false
+icon: link-horizontal
+name: 'Przyciski z linkami'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

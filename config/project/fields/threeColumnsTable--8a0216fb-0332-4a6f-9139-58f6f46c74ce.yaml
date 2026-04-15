@@ -1,0 +1,64 @@
+columnSuffix: null
+handle: threeColumnsTable
+instructions: null
+name: 'Tabela 3 kolumny'
+searchable: false
+settings:
+  addRowLabel: 'Dodaj wiersz'
+  columns:
+    __assoc__:
+      -
+        - col1
+        -
+          __assoc__:
+            -
+              - heading
+              - 'Kolumna 1'
+            -
+              - handle
+              - column1
+            -
+              - width
+              - ''
+            -
+              - type
+              - multiline
+      -
+        - col2
+        -
+          __assoc__:
+            -
+              - heading
+              - Kolumna2
+            -
+              - handle
+              - column2
+            -
+              - width
+              - ''
+            -
+              - type
+              - multiline
+      -
+        - col3
+        -
+          __assoc__:
+            -
+              - heading
+              - Kolumna3
+            -
+              - handle
+              - column3
+            -
+              - width
+              - ''
+            -
+              - type
+              - multiline
+  defaults: null
+  maxRows: null
+  minRows: null
+  staticRows: false
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Table

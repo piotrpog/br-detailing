@@ -1,0 +1,89 @@
+color: orange
+description: null
+fieldLayouts:
+  3cd16d55-f8f2-424c-890e-364dbf7d7a0f:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T13:50:36+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1946df57-f1a1-4571-ae68-5fb0e4aa2b78
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T12:37:22+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: eded6fc3-e4c3-43f6-b8c4-98c26237394b # field.richText
+            handle: text
+            instructions: null
+            label: Tekst
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fe9410f9-2929-4db1-a24e-989b06e8fe04
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T12:37:22+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: backgroundImage
+            instructions: null
+            label: 'Obraz w tle'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6e5fe77e-7d8b-4529-97c5-8837ca5ea4cf
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 32687590-dda3-4006-80de-07a3f51f405c
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T12:37:22+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8544e8d0-3dab-43e9-8e20-d3fdc72dffc4
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: 7cabfe17-645a-4196-8f6c-6875a5c7361e
+        userCondition: null
+handle: hero
+hasTitleField: false
+icon: user
+name: 'Sekcja tytułowa'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

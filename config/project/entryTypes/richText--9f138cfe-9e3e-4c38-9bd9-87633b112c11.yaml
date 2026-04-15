@@ -1,0 +1,74 @@
+color: blue
+description: null
+fieldLayouts:
+  dc729959-7971-4218-8e22-f73aa058d571:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-16T15:44:13+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9ff1707e-4285-4f7a-bc2b-0ab305e4e8e1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-16T15:20:56+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: eded6fc3-e4c3-43f6-b8c4-98c26237394b # field.richText
+            handle: textContent
+            instructions: null
+            label: field.richContent
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 38b10432-c0ac-45b3-b2a3-ca723a1edcc6
+            userCondition: null
+            warning: null
+            width: 100
+        name: tab.content
+        uid: e6dc457b-54d7-4303-a6e8-54d6be5b95d3
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-16T15:20:56+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9b070bfa-5445-44ce-be08-443f447838b2
+            userCondition: null
+            warning: null
+            width: 100
+        name: tab.settings
+        uid: 5e3f921b-aa9b-49a7-a2aa-c4bf70763280
+        userCondition: null
+handle: richText
+hasTitleField: false
+icon: file-lines
+name: block.richText
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

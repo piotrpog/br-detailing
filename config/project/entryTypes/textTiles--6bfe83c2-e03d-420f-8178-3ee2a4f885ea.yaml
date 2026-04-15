@@ -1,0 +1,74 @@
+color: green
+description: null
+fieldLayouts:
+  c10741bd-32e2-4cd7-aa29-8a473d7741b5:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-28T17:47:50+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fceca257-4350-459c-827c-dd19036eea35
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-28T17:50:58+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 26192114-e932-48ab-ae02-2e616a4aafc7 # Lista kafelków z tekstem
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a09a830f-9e38-439f-b78f-31a865afe1f9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 37b7fa32-b7eb-4aa7-bd79-4d8c7f20d581
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-28T17:47:50+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4a3f3b52-a055-454e-9598-5b527d2642fa
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: c090dc39-3807-4023-b18c-efb4fca91dd1
+        userCondition: null
+handle: textTiles
+hasTitleField: false
+icon: grid-2
+name: 'Kafelki z tekstem'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

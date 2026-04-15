@@ -1,0 +1,74 @@
+color: violet
+description: null
+fieldLayouts:
+  17c9bd92-a823-4db1-85c5-95fc15b4e826:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-14T15:30:32+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7c1da501-bf36-4a10-8357-814ad4f5131b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-09-14T15:30:32+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: d4aeb89e-7a39-4c65-95e7-d7e9a7e95b6e # field.switchDisabled
+            handle: showAll
+            instructions: null
+            label: 'Pokaż wszystkie'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 315e8854-911c-49f4-8a40-9b19a45bb91c
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 60f0a44e-a284-4d58-9bfb-886037fc0f0a
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-14T15:30:32+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 592d1832-689e-4896-8044-e8c7820687c1
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: d1b99f7f-d1ea-4dc4-bf51-517296aa71f6
+        userCondition: null
+handle: blogList
+hasTitleField: false
+icon: newspaper
+name: 'Blog lista'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

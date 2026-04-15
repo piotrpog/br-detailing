@@ -1,0 +1,97 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'block-hero',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockOutsideContainer %}
+<section class="py-6 py-md-16 py-lg-20 py-xxl-24 bg-img cover-background secondary-overlay" data-overlay-dark="7">
+
+    {% if entry.backgroundImage.exists() %}
+        {% set settings =
+            [
+                {
+                    asset: entry.backgroundImage.one(),
+                    transform: {
+                        width: 2000,
+                    },
+                }
+            ]
+        %}
+        {% set htmlAttributes = {
+            class: 'block-hero__background',
+        } %}
+        {{ craft.images.pictureMultiple(settings, htmlAttributes) }}
+
+    {% endif %}
+
+    <div class="container pt-1-9 pt-sm-6 pt-md-0 mt-n1-9 block-hero__content">
+        <div class="row align-items-center position-relative z-index-1 justify-content-center">
+            <div class="col-md-10 col-lg-9 col-xl-8 col-xxl-12 text-center py-5">
+                {% if entry.sectionHeader.eyebrow %}
+                <span class="text-white text-uppercase small letter-spacing-4 d-block mb-3 font-weight-600"
+                      data-aos="fade-down"
+                      data-aos-delay="100"
+                >
+                    {{ entry.sectionHeader.eyebrow|nl2br }}
+                </span>
+                {% endif %}
+                <h1 class="display-13 display-sm-10 display-md-6 display-lg-4 display-xl-3 mb-4 text-white"
+                    data-aos="fade-down"
+                    data-aos-delay="100"
+                >
+                    {{ entry.sectionHeader.headerMain|replace({
+                        '<strong>': '<strong class="title-sm banner">',
+                    })|raw }}
+                </h1>
+                {% if entry.text %}
+                <div class="mb-2-3 display-md-28 w-lg-80 mx-auto text-white d-block  block-hero__text-small text-normal"
+                     data-aos="fade-down"
+                     data-aos-delay="300"
+                >
+                    {{ entry.text }}
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    {# Dekoracyjne kształty geometryczne - unikalne dla GNS #}
+    <div class="hero-shapes" aria-hidden="true">
+        <div class="hero-shape hero-shape--diamond-1"></div>
+        <div class="hero-shape hero-shape--diamond-2"></div>
+        <div class="hero-shape hero-shape--square-1"></div>
+        <div class="hero-shape hero-shape--square-2"></div>
+        <div class="hero-shape hero-shape--line-1"></div>
+        <div class="hero-shape hero-shape--line-2"></div>
+        <div class="hero-shape hero-shape--dot-grid"></div>
+        <div class="hero-shape hero-shape--ring"></div>
+    </div>
+
+</section>
+{% endblock %}
+
+{% css %}
+.block-hero__text-small{
+    margin-top: 3rem;
+}
+.block-hero{
+    position: relative;
+}
+.block-hero__background{
+    z-index: 1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+.block-hero__content{
+    z-index: 2;
+}
+{% endcss %}

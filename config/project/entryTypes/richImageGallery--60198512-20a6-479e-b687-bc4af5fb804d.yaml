@@ -1,0 +1,40 @@
+color: null
+description: null
+fieldLayouts:
+  d7c712f6-0143-4581-97e3-98d6fae7e24d:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:dd93efc7-b609-4622-abd9-979b441635f0'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-10-06T18:50:31+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 15c2d3b6-a05a-43a8-86dd-e6fbf7b5cf00 # Zdjęcia
+            handle: images
+            instructions: null
+            label: Obrazy
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dd93efc7-b609-4622-abd9-979b441635f0
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 36554dc1-24fe-49c9-b4ac-f0cd3a31e7e6
+        userCondition: null
+handle: richImageGallery
+hasTitleField: false
+icon: null
+name: 'Galeria w tekście'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

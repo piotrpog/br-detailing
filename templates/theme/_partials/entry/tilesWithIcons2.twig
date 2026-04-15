@@ -1,0 +1,46 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'tiles-with-icons2',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockContent %}
+
+    {{ entry.sectionHeader.render() }}
+
+    <div class="row">
+        {%  for item in entry.tilesList.all() %}
+        <div class="col-lg-6">
+
+            <div class="d-flex mt-1-9 tiles-with-icons2__tile"
+                 data-aos="fade-down"
+                 data-aos-delay="{{ loop.index * 100 }}"
+            >
+
+                {% set icon = item.iconAsset.one() %}
+                {% if icon %}
+                <div class="flex-shrink-0 me-4">
+                    {% if icon.extension == 'svg' %}
+                        {{ svg(icon) }}
+                    {% else %}
+                        <img src="{{ icon.url }}" alt="">
+                    {% endif %}
+                </div>
+                {% endif %}
+
+                <div class="flex-grow-1 tiles-with-icons2__text">
+                    <p class="mb-0">
+                        {{ item.text|nl2br }}
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+        {% endfor %}
+    </div>
+
+{% endblock %}

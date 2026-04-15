@@ -1,0 +1,104 @@
+color: lime
+description: null
+fieldLayouts:
+  18633b19-a477-401f-ba65-4db83a1fc08e:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T12:40:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e069535e-b02b-4a89-8132-ed36b172f7d9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T12:40:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: eded6fc3-e4c3-43f6-b8c4-98c26237394b # field.richText
+            handle: text
+            instructions: null
+            label: Tekst
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c1d393ac-a571-4d3a-9bd1-481cccf88853
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T12:40:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: image1
+            instructions: null
+            label: 'Obraz 1'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d8dd9901-a81c-4987-9c1d-9c9306c406b3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T12:40:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: image2
+            instructions: null
+            label: 'Obraz 2'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c95b1c18-bd27-4553-a957-7ce94ba59a60
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 278595fd-1940-4dd7-9801-e1e5a3622eba
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T12:40:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6286f934-e348-42ea-afaf-d6bb5f9ff3e1
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: e078cbb4-832f-4042-a7d4-38652a8c0f58
+        userCondition: null
+handle: columnsImageAndText
+hasTitleField: false
+icon: table-columns
+name: 'Kolumny obraz i tekst'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

@@ -1,0 +1,152 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'block-contact',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockContent %}
+
+    {{ entry.sectionHeader.render({
+        class: 'text-center',
+    }) }}
+
+    {% set form = freeform.form("defaultForm") %}
+    {% if form %}
+    <div class="p-1-9 p-lg-5 block-contact__form"
+         data-aos="fade-down"
+         data-aos-delay="100"
+    >
+        {{ form.render() }}
+        <p class="block-contact__response-time">Kontakt roboczy w ciągu 24h</p>
+    </div>
+    {% endif %}
+
+    <div class="block-contact__tiles pt-2">
+    <div class="row">
+
+        <div class="col-lg-4">
+            <div class="block-contact__card"
+                 data-aos="fade-down"
+                 data-aos-delay="100"
+            >
+                <div class="block-contact__card-icon">
+                    <i class="ti-mobile"></i>
+                </div>
+                <h4 class="block-contact__card-title">Porozmawiaj o swojej inwestycji</h4>
+                <p class="block-contact__card-desc">Oddzwonimy w ciągu 24h i doradzimy najlepsze rozwiązanie</p>
+                <a href="tel:+48697148500" class="butn block-contact__card-cta">
+                    Zadzwoń teraz
+                </a>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="block-contact__card"
+                 data-aos="fade-down"
+                 data-aos-delay="200"
+            >
+                <div class="block-contact__card-icon">
+                    <i class="ti-email"></i>
+                </div>
+                <h4 class="block-contact__card-title">Skonsultuj projekt</h4>
+                <p class="block-contact__card-desc">Wyślij zapytanie - przygotujemy ofertę i skontaktujemy się w ciągu 24h</p>
+                <a href="mailto:biuro@gnspodjazdy.pl" class="butn block-contact__card-cta">
+                    Zamów ofertę
+                </a>
+            </div>
+        </div>
+
+    </div>
+    </div>
+
+{% endblock %}
+
+{% css %}
+.block-contact__form{
+    background: #8080801f;
+    width: 1000px;
+    margin: 0px auto;
+    max-width: 100%;
+}
+
+.block-contact__tiles{
+    width: 1000px;
+    margin: 0pc auto;
+    margin-top: 1rem;
+    max-width: 100%;
+}
+
+.block-contact__card {
+    background: #FDF8EE;
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.block-contact__response-time {
+    text-align: center;
+    color: #E8B630;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 1rem;
+    margin-bottom: 0;
+    letter-spacing: 0.03em;
+}
+
+.block-contact__card-icon {
+    width: 4rem;
+    height: 4rem;
+    background: #E8B630;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.block-contact__card-icon i {
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.block-contact__card-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: #1A1A1A;
+    margin-bottom: 0.75rem;
+}
+
+.block-contact__card-desc {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+.block-contact__card-cta {
+    display: inline-block;
+    background: #E8B630;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.block-contact__card-cta:hover {
+    background: #C9991A;
+    color: #fff;
+}
+
+{% endcss %}

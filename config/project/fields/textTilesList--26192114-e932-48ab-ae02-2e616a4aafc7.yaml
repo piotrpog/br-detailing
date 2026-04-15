@@ -1,0 +1,29 @@
+columnSuffix: null
+handle: textTilesList
+instructions: null
+name: 'Lista kafelków z tekstem'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 91201e0d-f54a-4e54-98ca-af31ea009777 # Lista kafelków z tekstem - pola
+        -
+          - group
+          - Ogólne
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

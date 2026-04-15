@@ -1,0 +1,117 @@
+{% set links = navTop.linksList.all() %}
+{% set logoAsset = settings.logoTop.one() %}
+
+<header class="header-style2 page-top br-page-top">
+    <div class="navbar-default">
+        <div class="container-fluid px-lg-1-6 px-xl-2-5 px-xxl-2-9">
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-12">
+                    <div class="menu_area alt-font">
+                        <nav class="navbar navbar-expand-lg navbar-light p-0">
+                            <div class="navbar-header navbar-header-custom">
+                                <a href="{{ currentSite.baseUrl }}" class="navbar-brand logodefault br-logo">
+                                    {% if logoAsset %}
+                                        <img src="{{ logoAsset.url }}" alt="B.R Detailing Garage">
+                                    {% else %}
+                                        <img src="/static/br-logo.png" alt="B.R Detailing Garage" class="br-logo__img">
+                                    {% endif %}
+                                </a>
+                            </div>
+
+                            <div class="navbar-toggler bg-primary" role="button" aria-label="Menu" tabindex="0"></div>
+
+                            <ul class="navbar-nav ms-auto br-nav" id="nav" style="display: none;">
+                                {% for item in links %}
+                                {% set link = item.singleLinkItem %}
+                                {% if link %}
+                                <li>
+                                    {{ tag('a', {
+                                        href: link.url,
+                                        target: link.target ? '_blank' : null,
+                                        text: link.label,
+                                    }) }}
+                                </li>
+                                {% endif %}
+                                {% endfor %}
+                            </ul>
+
+                            <div class="attr-nav align-items-xl-center ms-xl-auto main-font">
+                                <ul class="d-flex">
+                                    {% if settings.phone %}
+                                    <li class="d-none d-lg-inline-block">
+                                        <a href="tel:{{ settings.phone|replace({' ': ''}) }}" class="butn md br-cta-phone">
+                                            <span class="text-white">
+                                                <i class="fas fa-phone"></i> {{ settings.phone }}
+                                            </span>
+                                        </a>
+                                    </li>
+                                    {% endif %}
+                                    {% if settings.facebookLink %}
+                                    <li>
+                                        <a href="{{ settings.facebookLink }}" target="_blank" rel="noopener noreferrer" class="br-social-icon" aria-label="Facebook">
+                                            <i class="fab fa-facebook-f"></i>
+                                        </a>
+                                    </li>
+                                    {% endif %}
+                                    <li>
+                                        <a href="https://www.tiktok.com/@b.r.detailing.gar" target="_blank" rel="noopener noreferrer" class="br-social-icon" aria-label="TikTok">
+                                            <i class="fab fa-tiktok"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+{% css %}
+.page-top{
+    position: fixed;
+    top: 0px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+    width: 100%;
+}
+.navbar-nav{
+    flex-wrap: wrap;
+}
+.attr-nav{
+    position: relative;
+    top: -3px;
+}
+.navbar-toggler{
+    top: 10px;
+}
+@media(min-width: 992px){
+    .navbar-nav > li > a{
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+    .navbar > ul > li.has-sub > a::after {
+        top: 37%;
+    }
+}
+{% endcss %}
+
+{% js %}
+$('.navbar-nav a').on('click', function () {
+    $('.navbar-toggler').removeClass('menu-opened');
+    var mainmenu = $('.navbar-nav');
+    if (mainmenu.hasClass('open')) {
+        mainmenu.slideToggle().removeClass('open');
+    }
+});
+
+$(document).on("click", function(e) {
+    if (!$(e.target).closest(".navbar-nav").length && !$(e.target).closest(".navbar-toggler").length) {
+        $('.navbar-toggler').removeClass('menu-opened');
+        var mainmenu = $('.navbar-nav');
+        if (mainmenu.hasClass('open')) {
+            mainmenu.slideToggle().removeClass('open');
+        }
+    }
+});
+{% endjs %}

@@ -1,0 +1,59 @@
+color: indigo
+description: null
+fieldLayouts:
+  b9f5ce8b-89db-4246-8a41-215ff521d431:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T13:01:03+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a4eaa141-9ef6-4505-8229-bc3a850ac996
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 96e2d67d-6dc4-4e30-a4e3-5c9b153ca06f
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T13:01:03+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2ec993c2-af02-4335-ac44-9326a2c389f3
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: 425e5e49-e821-4028-8cfe-a0a87d5904aa
+        userCondition: null
+handle: blogIntro
+hasTitleField: false
+icon: newspaper
+name: 'Blog wstęp'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

@@ -1,0 +1,119 @@
+color: pink
+description: null
+fieldLayouts:
+  acba062b-edfd-45be-8784-653e18eb8c19:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T13:01:55+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e9aa471f-53bd-4676-886c-16b0da8a9510
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T14:59:04+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: phoneText
+            instructions: null
+            label: Telefon
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fbedbf12-9ef8-4f2b-8708-9a9a3d6a9b9d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T14:59:04+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: addressText
+            instructions: null
+            label: Adres
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 700b6590-080d-4c7f-b95e-1ea7140d9121
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T14:59:04+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: addressLink
+            instructions: null
+            label: 'Adres link'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 22ea8d7d-2150-4f05-bbcb-af879ca0db64
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-22T14:59:04+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: emailText
+            instructions: null
+            label: Email
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4c642ca2-124a-412d-aed4-2d48d9b3e1f7
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 344aa55b-099f-4e63-a601-9a6c01bb65c5
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T13:01:55+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 92ac0b9e-39e4-404c-98c2-2734e0b2f5bd
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: d926b715-7399-40b1-937f-f06d8b095d49
+        userCondition: null
+handle: contact
+hasTitleField: false
+icon: envelope
+name: Kontakt
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

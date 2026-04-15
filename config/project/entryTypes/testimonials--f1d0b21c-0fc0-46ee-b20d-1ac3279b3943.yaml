@@ -1,0 +1,64 @@
+allowLineBreaksInTitles: false
+color: indigo
+description: null
+fieldLayouts:
+  c1c7443e-b59f-45a8-b2c2-2e1b8935f921:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-04-14T15:14:42+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1a1ae4eb-b097-4c79-abdd-81fc40623c9e # Opinie - lista
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fc9ee926-1c71-4994-a113-f29b70542f9c
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 7976cac8-21ad-4af1-8f4a-b66e1448c14d
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-04-14T15:13:01+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f27c0f4b-0daa-41aa-846a-067d3fb0d875
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: 7c83ad55-f875-4bb6-a462-7fd4ac0156bc
+        userCondition: null
+    thumbFieldKey: null
+handle: testimonials
+hasTitleField: false
+icon: comment-dots
+name: Opinie
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

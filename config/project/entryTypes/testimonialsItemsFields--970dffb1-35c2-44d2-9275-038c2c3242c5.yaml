@@ -1,0 +1,58 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  9c0c0e48-22bb-4d22-89de-7cbc8d95dbb0:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-04-14T15:14:32+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: text
+            instructions: null
+            label: Tekst
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0ba59652-3fc0-47bd-86da-57f8ace8974f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-04-14T15:14:32+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: person
+            instructions: null
+            label: Osoba
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 028bb2fb-fe78-407b-bd3b-4ed8afa4f5ec
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 26bd9166-5df8-48bc-84d7-0d04f7e6b7df
+        userCondition: null
+    thumbFieldKey: null
+handle: testimonialsItemsFields
+hasTitleField: false
+icon: null
+name: Opinia
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

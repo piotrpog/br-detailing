@@ -1,0 +1,79 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'images-with-captions',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockContent %}
+
+    <div class="row">
+        {% for item in entry.imagesWithCaptionsItems.all() %}
+        <div class="col-12 col-md-4">
+            <div class="images-with-captions__item">
+
+                <a href="{{ item.image1.one().getUrl({width: 2100}) ?? null }}">
+                {% set settings =
+                    [
+                        {
+                            asset: item.imageAsset.one(),
+                            transform: {
+                                width: 500,
+                                mode: 'crop',
+                            },
+                        }
+                    ]
+                %}
+                {% set htmlAttributes = {
+                    class: 'images-with-captions__image',
+                } %}
+                {{ craft.images.pictureMultiple(settings, htmlAttributes) }}
+                </a>
+
+                <div class="images-with-captions__header">
+                    {{ item.header|nl2br }}
+                </div>
+
+                <div class="images-with-captions__header">
+                    {{ item.text }}
+                </div>
+
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="images-with-captions__cta-wrapper">
+        <a href="#kontakt" class="butn images-with-captions__cta">
+            Chcę podobny efekt
+        </a>
+    </div>
+
+{% endblock %}
+
+{% css %}
+.images-with-captions__cta-wrapper {
+    text-align: center;
+    margin-top: 2.5rem;
+}
+
+.images-with-captions__cta {
+    display: inline-block;
+    background: #E8B630;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.9rem 2.5rem;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.images-with-captions__cta:hover {
+    background: #C9991A;
+    color: #fff;
+}
+{% endcss %}

@@ -1,0 +1,74 @@
+color: emerald
+description: null
+fieldLayouts:
+  69645acd-68b0-4a5f-bbdf-9ef021a887b9:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-08T05:58:34+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 15afa213-64b4-440b-a1d3-63587fd1801f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-09-08T05:58:34+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: e168b8f6-9a3c-47de-86dc-1fa8b0e473cf # Akordeon - lista
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0116b94c-4008-4fee-803c-69ace3fb30dc
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 8f163d94-cd06-481a-8e10-e11e14c5867e
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-08T05:58:34+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f76d1893-c7d8-449e-a9f5-3652650c9aee
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: a6b35f98-1b89-4d2f-a1be-6690b8096998
+        userCondition: null
+handle: accordion
+hasTitleField: false
+icon: align-justify
+name: Akordeon
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

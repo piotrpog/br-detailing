@@ -1,0 +1,28 @@
+fieldLayouts:
+  ee197ad0-ada7-4856-aabf-35ef8276f1ab:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-18T19:21:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 2d61270d-ecda-45a6-ac7b-91b0295b4041 # field.linksList
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6fda1fa1-19b4-4b72-a7ea-f41b8a896ed7
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 2796695d-df3f-4a1a-a63c-a9594ac39641
+        userCondition: null
+handle: footerLinks
+name: 'Linki stopka'
+sortOrder: 2

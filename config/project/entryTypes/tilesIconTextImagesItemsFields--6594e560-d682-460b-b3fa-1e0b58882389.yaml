@@ -1,0 +1,83 @@
+color: null
+description: null
+fieldLayouts:
+  74220bd7-b57b-4c6c-b607-4fcf90547509:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-09-10T12:08:39+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: header
+            instructions: null
+            label: Nagłówek
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3c8b9e57-ab79-4110-93a2-6b006cdf47ca
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-09-10T12:08:39+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: text
+            instructions: null
+            label: Tekst
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f33fdb1d-fe44-4d36-a606-92ff000aec8b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-09-10T12:08:39+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: iconAsset
+            instructions: null
+            label: Ikona
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: b90b0b7f-757c-4110-9e3b-0a43a853fa7d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-09-10T12:08:39+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: bgAsset
+            instructions: null
+            label: Tło
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: abb9bfc8-e661-4d31-b77d-e4cb3c0d9561
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: fc29da62-7609-435e-9129-0e883727b0e5
+        userCondition: null
+handle: tilesIconTextImagesItemsFields
+hasTitleField: false
+icon: null
+name: 'Kafelki ikona, tekst i tło - pozycje - pola'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

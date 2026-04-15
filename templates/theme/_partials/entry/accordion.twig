@@ -1,0 +1,39 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'faq-accordion',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockContent %}
+
+    <div class="px-1-9 px-sm-6 px-lg-0 pt-6 pt-sm-10 pb-10 pt-lg-12 pb-lg-12 position-relative">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                {{ entry.sectionHeader.render({
+                    class: 'text-center',
+                }) }}
+                <div class="accordion style1 br-accordion" id="accordion">
+                    {% for item in entry.accordionList.all() %}
+                        <div class="card">
+                            <h2 class="card-header" id="heading{{loop.index}}">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse{{loop.index}}" aria-expanded="false" aria-controls="collapse{{loop.index}}">
+                                    <span class="br-q-num">{{ '%02d'|format(loop.index) }}</span>
+                                    <span class="br-q-text">{{ item.header|nl2br }}</span>
+                                </button>
+                            </h2>
+                            <div id="collapse{{loop.index}}" class="accordion-collapse collapse" aria-labelledby="heading{{loop.index}}" data-bs-parent="#accordion">
+                                <div class="card-body">
+                                    {{ item.text|nl2br }}
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+{% endblock %}

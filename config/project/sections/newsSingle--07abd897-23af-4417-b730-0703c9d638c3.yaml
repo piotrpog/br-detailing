@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 2ed91652-7559-4dec-b07b-0272b3aab058 # Aktualności - pola
+handle: newsSingle
+maxAuthors: 1
+name: Aktualności
+previewTargets:
+  -
+    label: 'Strona podstawowa pozycja'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  cf71bf77-a719-49b4-b683-65b57024486c: # Wersja pl
+    enabledByDefault: true
+    hasUrls: true
+    template: theme/_pages/news-single
+    uriFormat: 'aktualnosci/{slug}'
+type: channel

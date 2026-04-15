@@ -1,0 +1,50 @@
+columnSuffix: null
+handle: richText
+instructions: null
+name: field.richText
+searchable: false
+settings:
+  availableTransforms: ''
+  availableVolumes: '*'
+  characterLimit: null
+  css: null
+  cssFile: null
+  defaultTransform: null
+  entryTypes:
+    -
+      uid: 60198512-20a6-479e-b687-bc4af5fb804d # Galeria w tekście
+  fullGraphqlData: false
+  headingLevels:
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+  js: null
+  jsFile: null
+  options: null
+  parseEmbeds: false
+  purifierConfig: null
+  purifyHtml: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  showWordCount: false
+  sourceEditingGroups:
+    - __ADMINS__
+  toolbar:
+    - heading
+    - '|'
+    - bold
+    - underline
+    - italic
+    - link
+    - bulletedList
+    - numberedList
+    - createEntry
+    - outdent
+    - indent
+    - sourceEditing
+  wordLimit: null
+translationKeyFormat: null
+translationMethod: site
+type: craft\ckeditor\Field

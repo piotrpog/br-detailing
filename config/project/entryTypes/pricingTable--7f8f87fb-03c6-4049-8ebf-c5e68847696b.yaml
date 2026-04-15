@@ -1,0 +1,80 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  1074e584-21ca-4a38-8d33-45f23f1f7498:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-04-09T21:55:27+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 5f716d6c-292b-479b-9f9c-aa4321bb3fd3 # field.sectionHeader
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 92420670-875e-40ec-9c6b-4767dfb4db41
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-04-09T21:57:04+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 8a0216fb-0332-4a6f-9139-58f6f46c74ce # Tabela 3 kolumny
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 89d9e1ef-4f9f-4cda-a9d5-5d3e363a35dd
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 3a265871-5920-4b13-b736-cc4d3692b02d
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-04-09T21:55:27+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 6bd88332-fd2c-4f42-823f-6c6b5a97194d # field.blockSettings
+            handle: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 54fc1319-02df-4875-b35f-3d3e76be368e
+            userCondition: null
+            warning: null
+            width: 100
+        name: Ustawienia
+        uid: e4114648-f8c7-4afc-950b-b8a64cf41cb6
+        userCondition: null
+    thumbFieldKey: null
+handle: pricingTable
+hasTitleField: false
+icon: circle-dollar
+name: 'Tabela cennik'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

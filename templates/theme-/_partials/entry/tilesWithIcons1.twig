@@ -1,0 +1,156 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'tiles-with-icons1 bg-secondary',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockContent %}
+
+    {{ entry.sectionHeader.render() }}
+
+    <div class="row mt-n1-9">
+        {%  for item in entry.tilesList.all() %}
+        <div class="col-sm-12 col-lg-4 {% if loop.length == 5 and (loop.index == 4 or loop.index == 5) %}col-xl-6{% else %}col-xl-4{% endif %} mt-1-9 px-4">
+            <div class="card-style16 text-center position-relative h-100 border border-color-light-black rounded"
+                 data-aos="fade-down"
+                 data-aos-delay="{{ loop.index * 100 }}"
+            >
+                <div class="card-body">
+                    <div class="shape-1"></div>
+                    <div class="shape-2"></div>
+
+                    {% set image = item.iconAsset.one() %}
+                    {% if image %}
+                    <div class="card-icon">
+
+                        {% if image.extension == 'svg' %}
+                            {{ svg(image) }}
+                        {% else %}
+                        {% set settings =
+                            [
+                                {
+                                    asset: image,
+                                    transform: {
+                                        width: 200,
+                                        height: 200,
+                                        mode: 'letterbox',
+                                    },
+                                }
+                            ]
+                        %}
+                        {% set htmlAttributes = {
+                            class: 'show',
+                        } %}
+                        {{ craft.images.pictureMultiple(settings, htmlAttributes) }}
+                        {% set settings =
+                            [
+                                {
+                                    asset: image,
+                                    transform: {
+                                    width: 200,
+                                    height: 200,
+                                    mode: 'letterbox',
+                                },
+                                }
+                            ]
+                        %}
+                        {% set htmlAttributes = {
+                            class: 'hide',
+                        } %}
+                        {{ craft.images.pictureMultiple(settings, htmlAttributes) }}
+                        {% endif %}
+                    </div>
+                    {% endif %}
+                    <h4 class="d-block">
+                        <a href="" style="pointer-events: none;">
+                            {{ item.text|nl2br }}
+                        </a>
+                    </h4>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    {% if entry.textBelowTiles %}
+    <p class="tiles-bottom-text text-center mt-4 pt-4">
+        {{ entry.textBelowTiles|nl2br }}
+    </p>
+    {% endif %}
+
+{% endblock %}
+
+{% css %}
+.card-style16 .card-body .card-icon::before {
+    display: none;
+}
+.card-style16 .card-body{
+    padding: 25px 25px;
+}
+.card-style16 .card-body h4 a{
+    line-height: 1.35;
+    color: white;
+}
+.card-style16 .card-body{
+    background: #d8d8d817;
+}
+.tiles-with-icons1{
+    .card-body .shape-1{
+        width: 15px;
+        height: 15px;
+        background-color: #1d2a34 !important;
+    }
+    .card-body .shape-2{
+        width: 15px;
+        height: 15px;
+    }
+    .card-body  .shape-2{
+        width: 15px;
+        height: 15px;
+        bottom: 15px;
+        right: 15px;
+    }
+    .border-color-light-black{
+        border-color: transparent !important;
+    }
+}
+
+.tiles-with-icons1 svg{
+    max-width: 100%;
+    width: 4rem;
+    height: auto;
+    fill: var(--main-color);
+    transition: 0.3s;
+}
+.tiles-with-icons1 .card-body:hover{
+    svg{
+        fill: white;
+    }
+}
+
+[data-content-block-id="450"]{
+    background-color: white !important;
+    .card-style16 .card-body{
+        background: #8080801f;
+    }
+    .card-style16 .card-body h4 a{
+        color: #42545e;
+    }
+    .card-body:hover .d-block a{
+        color: white;
+    }
+}
+
+.tiles-bottom-text {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+{% endcss %}

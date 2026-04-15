@@ -1,0 +1,192 @@
+dateModified: 1776179705
+elementSources:
+  craft\elements\Entry:
+    -
+      key: '*'
+      type: native
+    -
+      heading: Kanały
+      key: 'heading:1917d250-2007-4051-ab51-96a4c69ed45d'
+      type: heading
+    -
+      defaultSort:
+        - postDate
+        - desc
+      defaultViewMode: ''
+      disabled: false
+      key: 'section:d7bafb98-a13a-46ce-ac18-674c7c739ef0' # section.contentPage
+      tableAttributes:
+        - status
+        - postDate
+        - expiryDate
+        - link
+        - dateUpdated
+      type: native
+    -
+      defaultSort:
+        - postDate
+        - desc
+      defaultViewMode: ''
+      disabled: false
+      key: 'section:07abd897-23af-4417-b730-0703c9d638c3' # Aktualności
+      tableAttributes:
+        - status
+        - postDate
+        - expiryDate
+        - link
+      type: native
+    -
+      defaultSort:
+        - structure
+        - asc
+      defaultViewMode: ''
+      disabled: false
+      key: 'section:332b3c34-6971-4b7b-b9d5-8fa94cdcc11c'
+      tableAttributes:
+        - status
+        - postDate
+        - expiryDate
+        - link
+        - id
+      type: native
+    -
+      heading: ''
+      key: 'heading:1502dae3-2ef0-4419-8baa-55a1b8346620'
+      type: heading
+    -
+      key: 'section:125bb969-6fcd-4a69-8b39-7ccba21f2984' # section.sharedContent
+      type: native
+email:
+  fromEmail: kontakt@pogorzelskiweb.pl
+  fromName: Szablon
+  replyToEmail: null
+  template: null
+  transportSettings:
+    host: $MAIL_HOST
+    password: $MAIL_PASSWORD
+    port: ''
+    useAuthentication: '1'
+    username: $MAIL_USER
+  transportType: craft\mail\transportadapters\Smtp
+fs:
+  localFs:
+    hasUrls: true
+    name: fs.LocalFs
+    settings:
+      path: '@webroot/uploads'
+    type: craft\fs\Local
+    url: '@web/uploads'
+meta:
+  __names__:
+    0b8d3e9d-7490-4ac7-9a45-d66955886e6f: field.seoRobots # field.seoRobots
+    0c0233e7-0c29-42e5-b373-688e90b18535: entryType.contentPage # entryType.contentPage
+    0fa3af52-4e7c-4f71-9671-4abb4bb72dfe: field.sharedContentEntries # field.sharedContentEntries
+    1a1ae4eb-b097-4c79-abdd-81fc40623c9e: 'Opinie - lista' # Opinie - lista
+    01f840d2-6061-4bc6-85cb-d3ce86e96fff: volume.localVolume # volume.localVolume
+    2d61270d-ecda-45a6-ac7b-91b0295b4041: field.linksList # field.linksList
+    2ed91652-7559-4dec-b07b-0272b3aab058: 'Aktualności - pola' # Aktualności - pola
+    3daa580c-b96b-48de-a5a6-f3e0a4f4a8e8: 'Acowork 1.1' # Acowork 1.1
+    4f866230-c459-4399-965b-a7447127df53: 'Lista logo' # Lista logo
+    5b133666-bb07-4a1f-b590-8f4009ad9ee2: 'Lista kafelków' # Lista kafelków
+    5f716d6c-292b-479b-9f9c-aa4321bb3fd3: field.sectionHeader # field.sectionHeader
+    6bd88332-fd2c-4f42-823f-6c6b5a97194d: field.blockSettings # field.blockSettings
+    6bfe83c2-e03d-420f-8178-3ee2a4f885ea: 'Kafelki z tekstem' # Kafelki z tekstem
+    6d4996d1-b5df-4467-a2d1-df6ae902f77c: 'Kolumny obraz i tekst' # Kolumny obraz i tekst
+    07abd897-23af-4417-b730-0703c9d638c3: Aktualności # Aktualności
+    7c281045-bed4-4246-b8f5-149aa57c363c: field.distance # field.distance
+    7cb185ec-eeec-4cac-82f8-5ac58d88d65c: Lokalizacja # Lokalizacja
+    7f8f87fb-03c6-4049-8ebf-c5e68847696b: 'Tabela cennik' # Tabela cennik
+    8a0216fb-0332-4a6f-9139-58f6f46c74ce: 'Tabela 3 kolumny' # Tabela 3 kolumny
+    8e0bf467-4db0-4657-b48e-98bd26cf4d23: 'Blog wstęp' # Blog wstęp
+    9c1cfcf5-e67f-4597-bd71-ef21dfcdff7f: Video # Video
+    9f138cfe-9e3e-4c38-9bd9-87633b112c11: block.richText # block.richText
+    15c2d3b6-a05a-43a8-86dd-e6fbf7b5cf00: Zdjęcia # Zdjęcia
+    18cbd992-4ccb-4fa2-b415-4cf4e9a4f130: 'Akordeon - lista - pola' # Akordeon - lista - pola
+    29aa9c6e-99e1-49cb-9150-547b206d69d3: 'Sekcja tytułowa' # Sekcja tytułowa
+    29f77412-c7d8-42d5-8cf0-464fae352713: global.navTop # global.navTop
+    30a44582-37d6-4702-9535-3397861bec07: block.blockSharedContent # block.blockSharedContent
+    53a6eb74-54b4-429b-972e-363d6fffb7aa: field.seoAltTitle # field.seoAltTitle
+    82c8d58b-8ab1-4652-9518-c108b6acc38e: 'Kafelki ikona, tekst i tło' # Kafelki ikona, tekst i tło
+    113fa7ec-5eb7-4cf7-ac60-79a422448dc7: field.plainText # field.plainText
+    125bb969-6fcd-4a69-8b39-7ccba21f2984: section.sharedContent # section.sharedContent
+    377c63d7-283f-4950-8fec-6e7d58f9f8d8: 'kafelków - pola' # kafelków - pola
+    470fde4c-a209-4f8a-bfc7-ef4ce5807a7b: field.number # field.number
+    637bd44a-8369-4ee0-a359-0443fc6d60c8: 'Blog lista' # Blog lista
+    677c6894-1999-44f4-9d5c-58351a4ccd13: field.openGraphImage # field.openGraphImage
+    863a8a34-63ee-459a-a3f2-034c467f7fdb: field.seoSuffix # field.seoSuffix
+    970dffb1-35c2-44d2-9275-038c2c3242c5: Opinia # Opinia
+    1806f3ce-8ef8-44c7-b3d1-625b62307100: block.header # block.header
+    6594e560-d682-460b-b3fa-1e0b58882389: 'Kafelki ikona, tekst i tło - pozycje - pola' # Kafelki ikona, tekst i tło - pozycje - pola
+    22371b23-c1fd-4267-a487-a7b713257c1f: field.color # field.color
+    37242a51-4a95-406e-9cba-6398ff7388c5: 'Lista logo - pola' # Lista logo - pola
+    91201e0d-f54a-4e54-98ca-af31ea009777: 'Lista kafelków z tekstem - pola' # Lista kafelków z tekstem - pola
+    1646729e-d105-4b2f-aeaf-95142601a211: Kontakt # Kontakt
+    9587649f-edde-4620-b807-a5d516f8a276: field.plainTextSingleLine # field.plainTextSingleLine
+    26192114-e932-48ab-ae02-2e616a4aafc7: 'Lista kafelków z tekstem' # Lista kafelków z tekstem
+    33073512-6dca-42fc-a8da-0c4ae4caf103: Akordeon # Akordeon
+    49078135-3339-44ba-94de-5f7a183d0ac6: global.globalSeo # global.globalSeo
+    60198512-20a6-479e-b687-bc4af5fb804d: 'Galeria w tekście' # Galeria w tekście
+    a8ea1140-b940-472a-9c2b-c050a1e68dc5: 'Plik video' # Plik video
+    a19b6737-a7d5-4b16-9fdd-3abe3c24489f: field.singleLink # field.singleLink
+    a85dfae3-6527-43eb-b065-93c179acac8c: 'Kafelki z ikonami 1' # Kafelki z ikonami 1
+    ac8d77b1-2b5a-4e6c-9e50-cd39a35d52f1: 'Linki stopka' # Linki stopka
+    af1d42d5-1c95-4764-b2a6-2155d3e82304: Ustawienia # Ustawienia
+    af95a4a3-7f10-4b8f-ad4c-fb21ec0131e8: 'Dowolny kolor' # Dowolny kolor
+    b9ba7b60-3c9d-44f8-a006-5d74a0fc467f: field.seoDescription # field.seoDescription
+    b527451a-bf7d-4921-857f-e86593ae101a: field.pageBuilder # field.pageBuilder
+    b805633f-4704-47b2-9c3b-f4798df3e006: entryType.sharedContentEntry # entryType.sharedContentEntry
+    c64d269c-b9b7-40e1-a118-9d1f4ecdfb8f: entryType.linksList # entryType.linksList
+    ca496a48-e608-408c-91cd-c71a690d3d9d: 'Kafelki z ikonami 2' # Kafelki z ikonami 2
+    cea5cdc2-3e56-4d96-9748-f3cc895990e7: Galeria # Galeria
+    cedadca0-1edc-438d-949c-c5276794187f: field.imageAsset # field.imageAsset
+    cf71bf77-a719-49b4-b683-65b57024486c: 'Wersja pl' # Wersja pl
+    d4aeb89e-7a39-4c65-95e7-d7e9a7e95b6e: field.switchDisabled # field.switchDisabled
+    d7bafb98-a13a-46ce-ac18-674c7c739ef0: section.contentPage # section.contentPage
+    d717a6ff-959b-4795-bc5f-a205f3c1636a: 'Kondygnacje - pola' # Kondygnacje - pola
+    e2bbdc32-5bb1-4589-b34e-a0277ec0e7c1: 'Lista logo' # Lista logo
+    e30ebf54-746f-4029-b139-3cf04594c785: 'Kafelki ikona, tekst i tło - pozycje' # Kafelki ikona, tekst i tło - pozycje
+    e53bf52b-8e8a-430f-8e63-f5da95364eb9: field.textEmphasized # field.textEmphasized
+    e168b8f6-9a3c-47de-86dc-1fa8b0e473cf: 'Akordeon - lista' # Akordeon - lista
+    eded6fc3-e4c3-43f6-b8c4-98c26237394b: field.richText # field.richText
+    f1d0b21c-0fc0-46ee-b20d-1ac3279b3943: Opinie # Opinie
+    f53dfe55-441b-4657-88b5-2225ebfc7adb: field.showDefaultTitleSection # field.showDefaultTitleSection
+    fada7eb9-36ce-454f-8ae8-db626c73f68f: 'Przyciski z linkami' # Przyciski z linkami
+plugins:
+  _acowork-theme:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  ckeditor:
+    edition: standard
+    enabled: true
+    schemaVersion: 5.0.0.1
+  freeform:
+    edition: express
+    enabled: true
+    schemaVersion: 5.15.1
+  image-toolbox:
+    edition: lite
+    enabled: true
+    schemaVersion: 1.0.0
+  seomate:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  theme-toolbox:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+system:
+  edition: solo
+  live: true
+  name: 'B R Detailing'
+  retryDuration: null
+  schemaVersion: 5.9.0.8
+  timeZone: Europe/Warsaw
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true

@@ -1,0 +1,29 @@
+columnSuffix: null
+handle: tilesIconTextImageItems
+instructions: null
+name: 'Kafelki ikona, tekst i tło - pozycje'
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 6594e560-d682-460b-b3fa-1e0b58882389 # Kafelki ikona, tekst i tło - pozycje - pola
+        -
+          - group
+          - Ogólne
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

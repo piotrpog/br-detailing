@@ -1,0 +1,53 @@
+color: null
+description: null
+fieldLayouts:
+  9f9d3b91-ba77-46ab-a21a-b6c4342e7180:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-24T12:48:28+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: text
+            instructions: null
+            label: Tekst
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 11b2ffb9-4e8d-4d3c-b95f-62eb164d7a0a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-24T12:48:28+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: iconAsset
+            instructions: null
+            label: Ikona
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 562327fc-67d1-4932-8e16-875053925568
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 4c4370a5-5554-4a9b-9a89-bc04de5661b2
+        userCondition: null
+handle: tilesListFields
+hasTitleField: false
+icon: null
+name: 'kafelków - pola'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

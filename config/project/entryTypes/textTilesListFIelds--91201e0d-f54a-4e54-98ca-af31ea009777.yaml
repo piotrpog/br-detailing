@@ -1,0 +1,68 @@
+color: null
+description: null
+fieldLayouts:
+  cd575a59-4621-4211-a8c1-cd88f0227d8b:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-28T17:50:16+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: cedadca0-1edc-438d-949c-c5276794187f # field.imageAsset
+            handle: bgAsset
+            instructions: null
+            label: 'Obraz w tle'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6c5656d3-1cb9-4657-87ed-b1ceac555f8c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-28T17:50:16+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 113fa7ec-5eb7-4cf7-ac60-79a422448dc7 # field.plainText
+            handle: header
+            instructions: null
+            label: Nagłowek
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 132ec566-33ea-4700-95f7-282d6f6859d0
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-28T17:50:16+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: eded6fc3-e4c3-43f6-b8c4-98c26237394b # field.richText
+            handle: text
+            instructions: null
+            label: Tekst
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c7c6b853-7804-48ee-be9f-1cbc2155a876
+            userCondition: null
+            warning: null
+            width: 100
+        name: Zawartość
+        uid: 138cf623-c70b-4d7e-8a84-5edb5183c739
+        userCondition: null
+handle: textTilesListFIelds
+hasTitleField: false
+icon: null
+name: 'Lista kafelków z tekstem - pola'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

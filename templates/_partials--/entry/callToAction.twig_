@@ -1,0 +1,132 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'section-cta',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockOutsideContainer %}
+    {# background #}
+    {% set bg = entry.bgAsset.one() %}
+    {% if bg %}
+        <img src="{{ bg.url }}" alt="" class="section-cta__bg">
+    {% endif %}
+    <div class="section-cta__overlay"></div>
+{% endblock %}
+
+{% block blockContent %}
+
+    <div class="section-cta__content">
+        {# header #}
+        {% if entry.header %}
+        <h2 class="section-cta__header">
+            {{ entry.header|nl2br }}
+        </h2>
+        {% endif %}
+
+        {# text #}
+        {% if entry.text %}
+            <div class="rich-text section-cta__text">
+                {{ entry.text }}
+            </div>
+        {% endif %}
+
+        {# link #}
+        {% if entry.singleLinkItem.url %}
+        <div class="section-cta__link-wrapper">
+        <a href="{{ entry.singleLinkItem.url }}" class="butn md section-cta__btn" target="{{ entry.singleLinkItem.target }}">
+            <span class="text-white">
+                {{ entry.singleLinkItem.label }}
+            </span>
+        </a>
+        </div>
+        {% endif %}
+    </div>
+
+{% endblock %}
+
+{% css %}
+.section-cta {
+    position: relative;
+    overflow: hidden;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.section-cta__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.section-cta__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+.section-cta .container {
+    position: relative;
+    z-index: 2;
+}
+
+.section-cta__content {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+.section-cta__header {
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+}
+
+.section-cta__text {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.section-cta__text p {
+    margin: 0;
+}
+
+.section-cta__btn {
+    background: #E8B630;
+    border-radius: 10px;
+    padding: 0.9rem 2.5rem;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.section-cta__btn:hover {
+    background: #C9991A;
+}
+
+@media (max-width: 767px) {
+    .section-cta {
+        min-height: 300px;
+    }
+    .section-cta__header {
+        font-size: 1.5rem;
+    }
+}
+{% endcss %}
