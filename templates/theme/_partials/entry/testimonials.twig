@@ -22,6 +22,11 @@
                         <div class="testimonials-card__content">
                             {{ item.text|nl2br }}
                         </div>
+                        {% if item.person %}
+                        <div class="testimonials-card__person">
+                            {{ item.person }}
+                        </div>
+                        {% endif %}
                     </div>
                 </div>
             {% endfor %}
@@ -102,6 +107,16 @@
     .swiper-pagination-bullet-active{
         background-color: var(--rofiex-base);
     }
+}
+.testimonials-card__person{
+    /*font-style: italic;*/
+    color: var(--br-gold);
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.testimonials-section .swiper-pagination-bullet{
+    background: white;
 }
 {% endcss %}
 

@@ -1048,7 +1048,7 @@ body.br-detailing .pricing-table__col3 {
 body.br-detailing .content-block.link-buttons {
     padding-top: 0 !important;
     padding-bottom: 2.5rem !important;
-    margin-top: -3.5rem;
+    /*margin-top: -3.5rem;*/
     background: var(--br-dark);
 }
 body.br-detailing .link-buttons__wrapper {
@@ -1547,4 +1547,36 @@ html body.br-detailing .tiles-with-icons1.bg-secondary, body.br-detailing .tiles
     .text-muted{
         color: white !important;
     }
+}
+
+@media(max-width: 1023px){
+    .block-contact__single{
+        justify-content: flex-start !important;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .attr-nav {
+        float: left;
+        margin-right: 64px;
+    }
+    body.br-detailing .br-social-icon{
+        width: 26px;
+        height: 26px;
+        min-width: 26px;
+        min-height: 26px;
+    }
+    body.br-detailing .br-logo__img, body.br-detailing .br-logo img{
+        height: 40px;
+    }
+    .menu_area .navbar-brand{
+        margin-right: 0px;
+    }
+}
+
+[data-content-block-id="2025"]{
+    background: black;
+    background-image: none !important;
+    padding-bottom: 1rem !important;
+    margin-top: -5rem;
 }

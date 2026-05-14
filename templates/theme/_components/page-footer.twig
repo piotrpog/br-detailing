@@ -3,9 +3,9 @@
         <div class="row mt-n5 pb-6 pb-md-8 pb-lg-10 pb-xl-12">
             <div class="col-lg-6 mt-5">
                 <div>
-                    <a href="{{ currentSite.baseUrl }}" class="d-inline-block mb-4">
-                        <img src="/static/br-logo.png" alt="B.R Detailing Garage" class="br-footer-logo">
-                    </a>
+{#                    <a href="{{ currentSite.baseUrl }}" class="d-inline-block mb-4">#}
+{#                        <img src="/static/br-logo.png" alt="B.R Detailing Garage" class="br-footer-logo">#}
+{#                    </a>#}
                     <h2 class="text-white w-90 display-4 font-weight-800 mb-0 lh-3 page-footer__slogan">
                         {{ settings.footerSlogan }}
                     </h2>
@@ -16,7 +16,7 @@
                     <div class="col-sm-7 mt-5">
                         <div>
                             {% if settings.address %}
-                            <div class="textwidget">
+                            <div class="textwidget footer__address">
                                 {% if settings.addressHeader %}
                                     <div class="sec-title pb-2">
                                         <h3 class="text-white">{{ settings.addressHeader|nl2br }}</h3>
@@ -30,7 +30,7 @@
 
 
                             {% if settings.facebookLink %}
-                            <div class="textwidget mt-4">
+                            <div class="textwidget mt-4 footer__social">
                                 {% if settings.socialMediaHeader %}
                                 <div class="sec-title pb-2">
                                     <h3 class="text-white">{{ settings.socialMediaHeader|nl2br }}</h3>
@@ -44,7 +44,7 @@
                                     <i class="fab fa-tiktok"></i> TikTok
                                 </a>
                                 <br>
-                                <a class="mb-0 display-29 display-md-28 display-xl-27 text-white" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                                <a class="mb-0 display-29 display-md-28 display-xl-27 text-white" href="https://www.instagram.com/b.rdetailinggarage/" target="_blank" rel="noopener noreferrer">
                                     <i class="fab fa-instagram"></i> Instagram
                                 </a>
                             </div>
@@ -165,5 +165,15 @@
 }
 .br-footer-contact-link--phone {
     font-size: 1.15rem;
+}
+.footer__social, .footer__address{
+    i{
+        color: var(--br-gold);
+        padding: 0.5rem;
+    }
+}
+
+footer .email a::after{
+    display: none;
 }
 {% endcss %}

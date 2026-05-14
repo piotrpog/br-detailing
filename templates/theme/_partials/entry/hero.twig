@@ -1,0 +1,236 @@
+{% extends themePath('_components/page-builder-block-layout') %}
+
+{% set blockClass = [
+    'block-hero',
+] %}
+
+{% set containerClass = [
+] %}
+
+{% block blockOutsideContainer %}
+
+{#    {% macro imageOrVideo(options) %}#}
+{#        {% set options = {#}
+{#            asset: options.asset ?? null,#}
+{#            transform: options.transform ?? [],#}
+{#            classWrapper: options.classWrapper ?? null,#}
+{#            class: options.class ?? null,#}
+{#        } %}#}
+{#        {% if options.asset %}#}
+{#            <div class="{{ options.classWrapper }}">#}
+{#                {% if options.asset.kind == 'video' %}#}
+{#                    <video autoplay muted loop class="{{ options.class }}">#}
+{#                        <source src="{{ options.asset.url }}" type="video/mp4">#}
+{#                    </video>#}
+{#                {% endif %}#}
+{#                {% if options.asset.kind == 'image' %}#}
+{#                    {% set settings =#}
+{#                        [#}
+{#                            {#}
+{#                                asset: options.asset,#}
+{#                                transform: options.transform,#}
+{#                            }#}
+{#                        ]#}
+{#                    %}#}
+{#                    {% set htmlAttributes = {#}
+{#                        class: options.class,#}
+{#                    } %}#}
+{#                    {{ craft.images.pictureMultiple(settings, htmlAttributes) }}#}
+{#                {% endif %}#}
+{#            </div>#}
+{#        {% endif %}#}
+{#    {% endmacro %}#}
+
+
+    {% macro imageOrVideo(options) %}
+        {# 1. Ensure options exists to prevent errors if called empty #}
+        {% set options = options ?? {} %}
+
+        {# 2. Setup Variables & Fallbacks #}
+        {% set assetDesktop = options.assetDesktop ?? options.asset ?? null %}
+        {% set assetMobile = options.assetMobile ?? null %}
+
+        {% set transformDesktop = options.transformDesktop ?? options.transform ?? [] %}
+        {% set transformMobile = options.transformMobile ?? options.transform ?? [] %}
+
+        {% set classWrapper = options.classWrapper ?? null %}
+        {% set class = options.class ?? null %}
+
+        {# Define default media queries #}
+        {% set mediaDesktop = options.mediaDesktop ?? '(min-width: 768px)' %}
+        {% set mediaMobile = options.mediaMobile ?? '(max-width: 767px)' %}
+
+        {% if assetDesktop %}
+            <div class="{{ classWrapper }}">
+
+                {# ========================================== #}
+                {# CASE 1: Desktop Only (Visible on all sizes) #}
+                {# ========================================== #}
+                {% if not assetMobile %}
+                    {% if assetDesktop.kind == 'video' %}
+                        <video autoplay muted loop playsinline class="{{ class }}">
+                            <source src="{{ assetDesktop.url }}" type="video/mp4">
+                        </video>
+                    {% elseif assetDesktop.kind == 'image' %}
+                        {{ craft.images.pictureMultiple([
+                            {
+                                asset: assetDesktop,
+                                transform: transformDesktop
+                            }
+                        ], { class: class }) }}
+                    {% endif %}
+
+                    {# ========================================== #}
+                    {# CASE 2: Both Desktop and Mobile Present    #}
+                    {# ========================================== #}
+                {% else %}
+
+                    {# A. Both are Images #}
+                    {% if assetDesktop.kind == 'image' and assetMobile.kind == 'image' %}
+                        {{ craft.images.pictureMultiple([
+                            {
+                                asset: assetDesktop,
+                                transform: transformDesktop,
+                                media: mediaDesktop
+                            },
+                            {
+                                asset: assetMobile,
+                                transform: transformMobile,
+                                media: mediaMobile,
+                            }
+                        ], { class: class }) }}
+
+                        {# B. Both are Videos #}
+                    {% elseif assetDesktop.kind == 'video' and assetMobile.kind == 'video' %}
+                        <video autoplay muted loop playsinline class="{{ class }}">
+                            <source src="{{ assetDesktop.url }}" type="video/mp4" media="{{ mediaDesktop }}">
+                            <source src="{{ assetMobile.url }}" type="video/mp4" media="{{ mediaMobile }}">
+                        </video>
+
+                        {# C. Mixed: Desktop Image + Mobile Video #}
+                    {% elseif assetDesktop.kind == 'image' and assetMobile.kind == 'video' %}
+                        <div class="desktop-media-wrapper">
+                            {{ craft.images.pictureMultiple([
+                                {
+                                    asset: assetDesktop,
+                                    transform: transformDesktop,
+                                    media: mediaDesktop
+                                }
+                            ], { class: class, loading: 'lazy' }) }}
+                        </div>
+
+                        <video autoplay muted loop playsinline class="{{ class }}">
+                            <source src="{{ assetMobile.url }}" type="video/mp4" media="{{ mediaMobile }}">
+                        </video>
+
+                        {# D. Mixed: Desktop Video + Mobile Image #}
+                    {% elseif assetDesktop.kind == 'video' and assetMobile.kind == 'image' %}
+                        <video autoplay muted loop playsinline class="{{ class }}">
+                            <source src="{{ assetDesktop.url }}" type="video/mp4" media="{{ mediaDesktop }}">
+                        </video>
+
+                        <div class="mobile-media-wrapper">
+                            {{ craft.images.pictureMultiple([
+                                {
+                                    asset: assetMobile,
+                                    transform: transformMobile,
+                                    media: mediaMobile
+                                }
+                            ], { class: class, loading: 'lazy' }) }}
+                        </div>
+                    {% endif %}
+
+                {% endif %}
+            </div>
+        {% endif %}
+    {% endmacro %}
+
+
+<section class="py-6 py-md-16 py-lg-20 py-xxl-24 bg-img cover-background secondary-overlay" data-overlay-dark="7">
+
+{#    {% if entry.backgroundImage.exists() %}#}
+{#        {% set settings =#}
+{#            [#}
+{#                {#}
+{#                    asset: entry.backgroundImage.one(),#}
+{#                    transform: {#}
+{#                        width: 2000,#}
+{#                    },#}
+{#                }#}
+{#            ]#}
+{#        %}#}
+{#        {% set htmlAttributes = {#}
+{#            class: 'block-hero__background',#}
+{#        } %}#}
+{#        {{ craft.images.pictureMultiple(settings, htmlAttributes) }}#}
+
+{#    {% endif %}#}
+
+    {{ _self.imageOrVideo({
+        assetDesktop: entry.imageOrVideoBg.one(),
+        assetMobile: entry.imageOrVideoBgMobile.one(),
+        class: 'block-hero__background',
+        transform: {
+            width: 2000,
+        },
+    }) }}
+
+    <div class="container pt-1-9 pt-sm-6 pt-md-0 mt-n1-9 block-hero__content">
+        <div class="row align-items-center position-relative z-index-1 justify-content-center">
+            <div class="col-md-10 col-lg-9 col-xl-8 col-xxl-12 text-center py-5">
+                {% if entry.sectionHeader.eyebrow %}
+                <span class="text-white text-uppercase small letter-spacing-4 d-block mb-3 font-weight-600"
+                      data-aos="fade-down"
+                      data-aos-delay="100"
+                >
+                    {{ entry.sectionHeader.eyebrow|nl2br }}
+                </span>
+                {% endif %}
+                <h1 class="display-13 display-sm-10 display-md-6 display-lg-4 display-xl-3 mb-4 text-white"
+                    data-aos="fade-down"
+                    data-aos-delay="100"
+                >
+                    {{ entry.sectionHeader.headerMain|replace({
+                        '<strong>': '<strong class="title-sm banner">',
+                    })|raw }}
+                </h1>
+                {% if entry.text %}
+                <div class="mb-2-3 display-md-28 w-lg-80 mx-auto text-white d-block  block-hero__text-small text-normal"
+                     data-aos="fade-down"
+                     data-aos-delay="300"
+                >
+                    {{ entry.text }}
+                </div>
+                {% endif %}
+{#                <a href="contact.html" class="butn"><span>Free Quote</span></a>#}
+            </div>
+        </div>
+    </div>
+    <div class="bg-primary p-14 p-lg-20 p-xxl-24 d-inline-block rounded-circle position-absolute left-n10 left-lg-n15 left-xl-n10 bottom-n15 ani-top-bottom z-index-1 d-none d-md-block block-hero__content"></div>
+    <div class="banner-shape1 block-hero__content"></div>
+    <img src="img/content/shape10.png" class="position-absolute right-5 top-10 z-index-3 ani-left-right d-none d-md-block block-hero__content">
+    <div class="d-inline-block p-3 border border-width-2 border-white-color top-20 left-10 ani-move position-absolute rounded-circle z-index-1 block-hero__content"></div>
+</section>
+{% endblock %}
+
+{% css %}
+.block-hero__text-small{
+    margin-top: 3rem;
+}
+.block-hero{
+    position: relative;
+}
+.block-hero__background{
+    z-index: 1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+.block-hero__content{
+    z-index: 2;
+}
+{% endcss %}
